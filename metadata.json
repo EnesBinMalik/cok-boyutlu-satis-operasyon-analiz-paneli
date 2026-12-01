@@ -1,0 +1,6 @@
+{
+  "name": "Çok Boyutlu Satış ve Operasyon Analiz Paneli",
+  "description": "Enes Öztürk için Microsoft Excel PivotTable odaklı çok boyutlu satış, bölge, ürün ve operasyonel risk karar destek paneli ve uygulama rehberi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
